@@ -26,3 +26,10 @@ The first version of AsteorBar was released on CurseForge at Jan 7th, 2024. And 
 In the following days, AsteorBar had been extended to be available on Minecraft 1.18.2 to 1.20.2 for both Forge and Fabric, and NeoForge later. That's when I realized that most players are not playing on Minecraft 1.19.4 though it's the last minor version of 1.19, but it doesn't matter now. As AsteorBar is supporting more and more Minecraft versions and mod loaders, the total download amount has been increasing much faster than before, at March 16th, 2 months after the first release, the total downloads had reached 5000, and the milestone of 10000 downloads was achieved at April 21st.
 
 Appreciate to those who have chosen AsteorBar, sincerely.
+
+# Acknowledgements
+
+- [AppleSkin](https://github.com/squeek502/AppleSkin) by squeek502
+- [Neat](https://github.com/VazkiiMods/Neat) by VazkiiMods
+
+I learnt how to sync data and render entity bars from them, this mod cannot be made without their open-source code.
